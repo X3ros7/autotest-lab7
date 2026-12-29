@@ -1,0 +1,11 @@
+{
+  "name": "lab7",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node run.js"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "newman": "^6.2.3"
+  }
+}
